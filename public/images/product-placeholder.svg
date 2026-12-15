@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f8fb"/>
+      <stop offset="1" stop-color="#e7eff5"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="39" y1="43" x2="83" y2="91" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d8e6ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="18" fill="url(#background)"/>
+  <ellipse cx="61" cy="94" fill="#cbd8e2" rx="28" ry="5"/>
+  <path d="M37 47h48l-4 40H41l-4-40Z" fill="url(#bag)" stroke="#8198a8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M49 49v-7a12 12 0 0 1 24 0v7" stroke="#8198a8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M47 61h28" stroke="#b3c5d1" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="61" cy="72" r="4" fill="#005a9c"/>
+</svg>

@@ -1,0 +1,91 @@
+.product-actions {
+  display: flex;
+  justify-content: center;
+
+}
+
+.product-actions-trigger {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #77798b;
+  background: transparent;
+  font-size: 13px;
+
+}
+
+.product-actions-trigger:hover,
+.product-actions-trigger[aria-expanded='true'] {
+  border-color: #e9e8f4;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+
+}
+
+.product-actions-menu {
+  position: fixed;
+  z-index: 1100;
+  width: 176px;
+  padding: 6px;
+  border: 1px solid var(--color-border);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 14px 32px rgb(34 36 58 / 17%);
+
+}
+
+.product-actions-menu button {
+  display: flex;
+  width: 100%;
+  min-height: 36px;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 9px;
+  border: 0;
+  border-radius: 7px;
+  color: #55576c;
+  background: transparent;
+  font-size: 11px;
+  text-align: left;
+  transition: color 0.15s ease, background 0.15s ease;
+
+}
+
+.product-actions-menu button > .bi {
+  width: 17px;
+  color: var(--color-primary);
+  font-size: 13px;
+
+}
+
+.product-actions-menu button:hover,
+.product-actions-menu button:focus-visible {
+  color: var(--color-text-heading);
+  background: #f6f6fa;
+  outline: none;
+
+}
+
+.product-actions-menu .product-actions-delete {
+  padding-top: 10px;
+  margin-top: 5px;
+  border-top: 1px solid var(--color-border);
+  border-radius: 0 0 7px 7px;
+  color: #c44f59;
+
+}
+
+.product-actions-menu .product-actions-delete > .bi {
+  color: var(--color-danger);
+}
+
+.product-actions-menu .product-actions-delete:hover,
+.product-actions-menu .product-actions-delete:focus-visible {
+  color: #b43e48;
+  background: #fff2f2;
+
+}

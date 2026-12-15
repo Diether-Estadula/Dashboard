@@ -1,0 +1,132 @@
+.orders-table {
+  min-width: 740px;
+  --bs-table-bg: transparent;
+
+}
+
+.products-table {
+  min-width: 1180px;
+
+}
+
+.orders-table thead th {
+  padding: 10px 14px;
+  border-top: 1px solid #f0f0f4;
+  border-bottom: 1px solid #f0f0f4;
+  color: #9b9dad;
+  background: #fbfbfd;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.55px;
+  white-space: nowrap;
+
+}
+
+.orders-table thead th:first-child,
+.orders-table tbody td:first-child {
+  padding-left: 20px;
+
+}
+
+.orders-table tbody td {
+  height: 49px;
+  padding: 8px 14px;
+  border-color: #f2f2f6;
+  color: var(--color-text-body);
+  font-size: 10px;
+  white-space: nowrap;
+
+}
+
+.orders-table tbody tr:nth-child(even) > td {
+  background-color: #f7f9fc;
+
+}
+
+.orders-table tbody tr.data-table-row {
+  height: 52px;
+}
+
+.orders-table tbody tr.data-table-row > td {
+  height: 52px;
+  max-height: 52px;
+  overflow: hidden;
+}
+
+.orders-table tbody tr:last-child td {
+  border-bottom: 0;
+
+}
+
+.order-id,
+.amount-cell {
+  color: var(--color-text-heading) !important;
+  font-weight: 600;
+
+}
+
+.muted-cell {
+  color: #9698a9 !important;
+
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 7px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 600;
+
+}
+
+.status-badge i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+
+}
+
+.status-paid {
+  color: var(--color-success);
+  background: var(--color-success-background);
+
+}
+
+.status-pending {
+  color: var(--color-warning);
+  background: var(--color-warning-background);
+
+}
+
+.status-refunded {
+  color: #77788a;
+  background: #f0f0f4;
+
+}
+
+.status-active {
+  color: var(--color-success);
+  background: var(--color-success-background);
+
+}
+
+.status-low-stock {
+  color: var(--color-warning);
+  background: var(--color-warning-background);
+
+}
+
+.status-out-of-stock {
+  color: var(--color-danger);
+  background: var(--color-danger-background);
+
+}
+
+.status-draft {
+  color: #77788a;
+  background: #f0f0f4;
+
+}

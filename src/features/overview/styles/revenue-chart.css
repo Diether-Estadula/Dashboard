@@ -1,0 +1,169 @@
+.period-select {
+  display: flex;
+  height: 29px;
+  align-items: center;
+  gap: 11px;
+  padding: 0 9px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  color: #77798d;
+  background: white;
+  font-size: 9px;
+
+}
+
+.period-select .bi {
+  font-size: 8px;
+
+}
+
+.revenue-summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 20px 0 11px;
+
+}
+
+.revenue-summary > strong {
+  color: #2b2c40;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 21px;
+  letter-spacing: -0.7px;
+
+}
+
+.revenue-summary > strong span {
+  color: #8c8ea0;
+  font-size: 13px;
+
+}
+
+.summary-period {
+  color: #a2a4b2;
+  font-size: 9px;
+
+}
+
+.chart-wrap {
+  display: flex;
+  height: 177px;
+  gap: 12px;
+
+}
+
+.chart-y-labels {
+  display: flex;
+  width: 28px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 0 19px;
+  color: #a5a7b5;
+  font-size: 8px;
+  text-align: right;
+
+}
+
+.chart-canvas {
+  position: relative;
+  min-width: 0;
+  flex: 1;
+  padding-bottom: 19px;
+
+}
+
+.revenue-chart {
+  display: block;
+  width: 100%;
+  height: 151px;
+  overflow: visible;
+
+}
+
+.chart-grid line {
+  stroke: #f0f0f5;
+  stroke-dasharray: 3 4;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+
+}
+
+.chart-area {
+  fill: url(#revenue-fill);
+
+}
+
+.chart-line {
+  fill: none;
+  stroke: var(--color-primary);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+  vector-effect: non-scaling-stroke;
+
+}
+
+.chart-highlight-ring {
+  fill: #fff;
+  stroke: var(--color-primary-border);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+
+}
+
+.chart-highlight {
+  fill: var(--color-primary);
+  stroke: white;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+
+}
+
+.chart-x-labels {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  color: #a5a7b5;
+  font-size: 8px;
+
+}
+
+.chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  color: #77798d;
+  font-size: 9px;
+
+}
+
+.legend-swatch {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--color-primary);
+
+}
+
+.legend-period {
+  margin-left: 4px;
+  color: #a2a4b2;
+
+}
+
+@media (max-width: 479.98px) {
+  .period-select {
+      gap: 5px;
+      padding: 0 6px;
+      font-size: 8px;
+  
+  }
+  .summary-period {
+      font-size: 8px;
+  
+  }
+}

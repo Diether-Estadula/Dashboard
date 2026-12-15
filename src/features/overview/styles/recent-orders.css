@@ -1,0 +1,66 @@
+.orders-card {
+  overflow: hidden;
+
+}
+
+.orders-heading {
+  align-items: center;
+  padding: 18px 20px 15px;
+
+}
+
+.view-all-link {
+  color: var(--color-primary);
+  font-size: 9px;
+  font-weight: 600;
+
+}
+
+.view-all-link .bi {
+  margin-left: 3px;
+
+}
+
+.customer-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #55576c;
+  font-weight: 500;
+
+}
+
+.customer-avatar {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 8px;
+  font-weight: 700;
+
+}
+
+.avatar-lavender {
+  color: #7556a5;
+  background: #efe7ff;
+
+}
+
+.avatar-peach {
+  color: #a96345;
+  background: #ffede3;
+
+}
+
+.avatar-mint {
+  color: #39836f;
+  background: #e2f5ef;
+
+}
+
+.avatar-sky {
+  color: #4774a3;
+  background: #e5f0ff;
+
+}

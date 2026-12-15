@@ -1,0 +1,353 @@
+.products-skeleton-block {
+  display: block;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #eceef3 25%, #f7f8fa 37%, #eceef3 63%);
+  background-size: 400% 100%;
+  animation: products-skeleton-shimmer 1.35s ease infinite;
+}
+
+.products-skeleton-heading {
+  display: grid;
+  gap: 8px;
+}
+
+.products-skeleton-eyebrow {
+  width: 58px;
+  height: 7px;
+}
+
+.products-skeleton-title {
+  width: 130px;
+  height: 25px;
+  border-radius: 6px;
+}
+
+.products-skeleton-subtitle {
+  width: 255px;
+  max-width: 70vw;
+  height: 9px;
+}
+
+.products-skeleton-button {
+  width: 104px;
+  height: 36px;
+  border-radius: 7px;
+}
+
+.products-skeleton-stat {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.products-skeleton-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.products-skeleton-stat-label {
+  width: 85px;
+  height: 8px;
+}
+
+.products-skeleton-stat-icon {
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+}
+
+.products-skeleton-stat-value {
+  width: 95px;
+  height: 23px;
+}
+
+.products-skeleton-stat-foot {
+  width: 125px;
+  height: 8px;
+}
+
+.products-skeleton-card {
+  overflow: hidden;
+}
+
+.products-skeleton-section-title {
+  width: 124px;
+  height: 12px;
+}
+
+.products-skeleton-section-caption {
+  width: 210px;
+  height: 8px;
+}
+
+.products-skeleton-card .products-toolbar {
+  padding-bottom: 15px;
+}
+
+.products-skeleton-card .products-filters {
+  min-height: 48px;
+}
+
+.products-skeleton-filter-title {
+  width: 46px;
+  height: 8px;
+}
+
+.products-skeleton-filter {
+  width: 116px;
+  height: 30px;
+  border: 1px solid #eceef3;
+  border-radius: 7px;
+}
+
+.products-skeleton-filter-reset {
+  width: 64px;
+  height: 8px;
+  margin-left: auto;
+}
+
+.products-skeleton-table-toolbar,
+.products-skeleton-toolbar-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.products-skeleton-table-toolbar {
+  min-height: 58px;
+  padding: 10px 20px;
+}
+
+.products-skeleton-toolbar-actions {
+  justify-content: flex-end;
+}
+
+.products-skeleton-page-size {
+  width: 110px;
+  height: 28px;
+}
+
+.products-skeleton-search {
+  width: 220px;
+  height: 34px;
+  border: 1px solid #eceef3;
+  border-radius: 7px;
+}
+
+.products-skeleton-export {
+  width: 82px;
+  height: 34px;
+  border: 1px solid #eceef3;
+  border-radius: 7px;
+}
+
+.products-skeleton-table-wrap {
+  max-width: 100%;
+  max-height: 420px;
+  overflow: hidden;
+}
+
+.products-skeleton-column-title {
+  width: 52px;
+  height: 7px;
+}
+
+.products-skeleton-table-wrap th:first-child .products-skeleton-column-title {
+  width: 61px;
+}
+
+.products-skeleton-table-wrap td {
+  height: 52px;
+}
+
+.products-skeleton-product {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.products-skeleton-product-image {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 8px;
+}
+
+.products-skeleton-product-copy {
+  display: grid;
+  gap: 5px;
+}
+
+.products-skeleton-product-name {
+  width: 76px;
+  height: 8px;
+}
+
+.products-skeleton-product-variant {
+  width: 96px;
+  height: 7px;
+}
+
+.products-skeleton-cell {
+  width: 48px;
+  height: 8px;
+}
+
+.products-skeleton-table-wrap td:nth-child(2) .products-skeleton-cell {
+  width: 55px;
+}
+
+.products-skeleton-table-wrap td:nth-child(7) .products-skeleton-cell {
+  width: 70px;
+}
+
+.products-skeleton-table-wrap td:nth-child(8) .products-skeleton-cell {
+  width: 64px;
+}
+
+.products-skeleton-cards {
+  display: none;
+}
+
+.products-skeleton-footer {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 20px;
+  border-top: 1px solid #f0f0f4;
+}
+
+.products-skeleton-footer-count {
+  width: 146px;
+  height: 8px;
+}
+
+.products-skeleton-pagination {
+  width: 130px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.products-skeleton-copyright {
+  width: 170px;
+  height: 8px;
+  margin: 0 auto;
+}
+
+@keyframes products-skeleton-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .products-skeleton-card .products-filters {
+    justify-content: center;
+  }
+
+  .products-skeleton-filter-reset {
+    margin-left: 0;
+  }
+
+  .products-skeleton-table-toolbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .products-skeleton-toolbar-actions {
+    flex: 1 0 100%;
+    justify-content: center;
+  }
+
+  .products-skeleton-table-wrap {
+    display: none;
+  }
+
+  .products-skeleton-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 10px;
+    padding: 0 14px 14px;
+  }
+
+  .products-skeleton-mobile-card {
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #eeeff4;
+    border-radius: 9px;
+    background: #fff;
+  }
+
+  .products-skeleton-mobile-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f4;
+  }
+
+  .products-skeleton-mobile-fields {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .products-skeleton-mobile-field {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .products-skeleton-mobile-label {
+    width: 62px;
+    height: 7px;
+  }
+
+  .products-skeleton-mobile-value {
+    width: 78px;
+    height: 8px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .products-skeleton-card .products-toolbar {
+    padding: 16px 14px;
+  }
+
+  .products-skeleton-card .products-filters {
+    gap: 8px;
+    margin-right: 14px;
+    margin-left: 14px;
+    padding: 10px;
+  }
+
+  .products-skeleton-filter-title {
+    flex-basis: 100%;
+  }
+
+  .products-skeleton-table-toolbar {
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .products-skeleton-footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .products-skeleton-block {
+    animation: none;
+  }
+}

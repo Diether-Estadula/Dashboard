@@ -1,0 +1,15 @@
+.user-avatar {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 50%;
+  background: var(--color-primary-tint);
+  object-fit: cover;
+}
+
+.user-avatar-large {
+  width: 48px;
+  height: 48px;
+  flex-basis: 48px;
+}

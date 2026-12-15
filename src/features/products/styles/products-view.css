@@ -1,0 +1,244 @@
+.products-card {
+  overflow: hidden;
+
+}
+
+.products-add-button {
+  display: inline-flex;
+  height: 36px;
+  align-items: center;
+  padding: 0 13px;
+  border: 1px solid var(--color-primary);
+  border-radius: 7px;
+  color: #fff;
+  background: var(--color-primary);
+  box-shadow: 0 2px 5px rgb(0 90 156 / 16%);
+  font-size: 10px;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.products-add-button:hover {
+  border-color: var(--color-primary-strong);
+  color: #fff;
+  background: var(--color-primary-strong);
+  transform: translateY(-1px);
+}
+
+.products-add-button:focus-visible {
+  outline: 3px solid var(--color-primary-border);
+  outline-offset: 2px;
+}
+
+.products-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 20px 15px;
+
+}
+
+.products-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 20px 10px;
+  padding: 10px 12px;
+  border: 1px solid #efeff4;
+  border-radius: 8px;
+  background: #fcfcfe;
+
+}
+
+.products-filter-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 4px;
+  color: #55576c;
+  font-size: 10px;
+  font-weight: 600;
+
+}
+
+.products-filter-control {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #858798;
+  font-size: 9px;
+
+}
+
+.products-filter-control > span {
+  white-space: nowrap;
+}
+
+.products-filter-reset {
+  margin-left: auto;
+  padding: 6px 4px;
+  border: 0;
+  color: var(--color-primary);
+  background: transparent;
+  font-size: 9px;
+  font-weight: 600;
+
+}
+
+.products-filter-reset:hover {
+  color: var(--color-primary-strong);
+
+}
+
+.products-search {
+  display: flex;
+  width: 220px;
+  height: 34px;
+  flex: 0 1 220px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  color: #999bac;
+  background: #fff;
+
+}
+
+.products-search .bi {
+  font-size: 12px;
+
+}
+
+.products-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  color: #414258;
+  background: transparent;
+  font-size: 10px;
+
+}
+
+.products-search input::placeholder {
+  color: #a3a5b4;
+
+}
+
+.product-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+}
+
+.product-thumbnail {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 8px;
+  object-fit: cover;
+
+}
+
+.product-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+}
+
+.product-copy strong {
+  color: var(--color-text-heading);
+  font-size: 11px;
+  font-weight: 600;
+
+}
+
+.product-copy small {
+  color: #9698a9;
+  font-size: 9px;
+
+}
+
+.products-empty-state {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.products-empty-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  margin-bottom: 4px;
+  border-radius: 12px;
+  color: var(--color-primary);
+  background: var(--color-primary-tint);
+  font-size: 17px;
+}
+
+.products-empty-state h3 {
+  margin: 0;
+  color: var(--color-text-heading);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.products-empty-state p {
+  max-width: 360px;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.products-empty-reset {
+  padding: 7px 10px;
+  margin-top: 3px;
+  border: 1px solid var(--color-primary-border);
+  border-radius: 6px;
+  color: var(--color-primary);
+  background: var(--color-primary-soft);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.products-empty-reset:hover {
+  color: var(--color-primary-strong);
+  background: var(--color-primary-tint);
+}
+
+@media (max-width: 479.98px) {
+  .products-toolbar {
+      align-items: stretch;
+      flex-direction: column;
+      padding: 16px 14px;
+  
+  }
+  .products-filters {
+      gap: 8px;
+      margin-right: 14px;
+      margin-left: 14px;
+      padding: 10px;
+  
+  }
+  .products-filter-title {
+      flex-basis: 100%;
+  
+  }
+  .products-filter-reset {
+      margin-left: auto;
+  
+  }
+  .products-search {
+      width: 100%;
+      flex-basis: auto;
+  
+  }
+}

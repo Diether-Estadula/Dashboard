@@ -1,0 +1,19 @@
+.notification-tone-blue {
+  color: var(--color-primary);
+  background: var(--color-primary-tint);
+}
+
+.notification-tone-green {
+  color: var(--color-success);
+  background: var(--color-success-background);
+}
+
+.notification-tone-orange {
+  color: var(--color-warning);
+  background: var(--color-warning-background);
+}
+
+.notification-tone-violet {
+  color: #795fe8;
+  background: #f0efff;
+}

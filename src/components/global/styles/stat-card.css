@@ -1,0 +1,128 @@
+.stat-card {
+  min-height: 130px;
+  padding: 16px 17px 14px;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+
+}
+
+.stat-card:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+
+}
+
+.stat-card:hover .stat-label,
+.stat-card:hover .stat-value,
+.stat-card:hover .positive-change,
+.stat-card:hover .stat-comparison,
+.stat-card:hover .stat-more {
+  color: #fff;
+
+}
+
+.stat-card:hover .stat-icon {
+  color: #fff;
+  background: rgb(255 255 255 / 18%);
+
+}
+
+.stat-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.stat-label {
+  color: #828497;
+  font-size: 10px;
+  font-weight: 500;
+
+}
+
+.stat-icon {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  place-items: center;
+  border-radius: 8px;
+  font-size: 13px;
+
+}
+
+.stat-icon-violet {
+  color: var(--color-primary);
+  background: var(--color-primary-tint);
+
+}
+
+.stat-icon-blue {
+  color: #4384d9;
+  background: #edf5ff;
+
+}
+
+.stat-icon-orange {
+  color: #dc8c43;
+  background: #fff5e9;
+
+}
+
+.stat-icon-green {
+  color: var(--color-success);
+  background: var(--color-success-background);
+
+}
+
+.stat-value {
+  margin: 9px 0 10px;
+  color: #27283d;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+  line-height: 1.1;
+
+}
+
+.stat-foot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+
+}
+
+.stat-comparison {
+  color: #a3a5b3;
+  font-size: 9px;
+
+}
+
+.stat-more {
+  margin-left: auto;
+  color: #a2a4b2;
+  font-size: 14px;
+
+}
+
+@media (max-width: 479.98px) {
+  .stat-card {
+      min-height: 124px;
+      padding: 13px 12px;
+  
+  }
+  .stat-label,
+    .stat-comparison {
+      font-size: 8px;
+  
+  }
+  .stat-value {
+      font-size: 20px;
+  
+  }
+  .stat-foot {
+      gap: 4px;
+  
+  }
+}
